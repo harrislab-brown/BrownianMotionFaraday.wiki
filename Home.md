@@ -17,10 +17,8 @@
   <li>
     Take the conical insert and screw it onto the leveler.
     <div align="center">
-      <img src="AssemblyGuide/Pictures/P2.jpeg" width="35%">
 ![P2](https://github.com/user-attachments/assets/fdcbed29-1565-400b-b6c4-120e687014d6)
 
-      <img src="AssemblyGuide/Pictures/P3.jpeg" width="35%">
 ![P3](https://github.com/user-attachments/assets/7994893d-3198-45ef-b34b-c26864797edd)
 
     </div>
