@@ -1,2 +1,2 @@
 This is the wiki associated with the paper: "Underdamped Brownian Motion on a Chaotic Fluid Interface." In it, you will find [[Assembly]] instructions as well as [[Experimental Setup and Use]] that will guide the user to setting up and using the platform. The paper is currently under review, and the preprint is available on Arxiv found [text](url).
-[Figure1.pdf](https://github.com/user-attachments/files/23859141/Figure1.pdf)
+<img width="780" height="664" alt="Screenshot 2025-12-01 at 11 12 30 AM" src="https://github.com/user-attachments/assets/d6d13826-a5f1-4077-b2f1-b44c3923d12f" />
