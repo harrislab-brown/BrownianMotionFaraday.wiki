@@ -1,3 +1,1 @@
-
-[[Assembly]]
-[[Experimental Setup and Use]]
+This is the wiki associated with the paper: "Underdamped Brownian Motion on a Chaotic Fluid Interface." In it, you will find [[Assembly]] instructions as well as [[Experimental Setup and Use]] that will guide the user to setting up and using the platform. 
