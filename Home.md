@@ -10,9 +10,11 @@
     </ul>
     In addition, a 3D-printed leveler and wrench are used to ensure that the bath is glued in as level and securely as possible.
     <div align="center">
-![P1](https://github.com/user-attachments/assets/a655c2ad-1bf1-49ab-8957-fbc935740389)
-    </div>
-  </li>
+
+
+  <p align="center">
+    <img src="https://github.com/user-attachments/assets/a655c2ad-1bf1-49ab-8957-fbc935740389" width="400" />
+  </p>
 
   <li>
     Take the conical insert and screw it onto the leveler.
