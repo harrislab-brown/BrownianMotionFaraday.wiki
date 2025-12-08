@@ -35,7 +35,7 @@
      <img src="https://github.com/user-attachments/assets/d8b9a064-0916-4bba-80a6-681077d22816" width="45%">
    </p>
 
-6. Fill the bath with water to the brim (volume: **XX mL**).  
+6. Fill the bath with water to the brim (volume: 39 mL).  
    A spillover zone allows slight overfill.  
    For 3D-printed white disks, under-fill by 5–10 mL to avoid particles sticking.
 
