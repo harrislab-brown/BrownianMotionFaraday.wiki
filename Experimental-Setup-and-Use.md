@@ -53,3 +53,11 @@
    <p align="center">
      <img src="https://github.com/user-attachments/assets/4d19fe56-9f07-4870-819c-3cca16e86a41" width="45%">
    </p>
+
+8. An example filming setup is shown below.
+   <p align="center">
+<img width="565" height="721" alt="Screenshot 2025-12-10 at 2 31 52 PM" src="https://github.com/user-attachments/assets/007fd752-7eb1-4eae-8bd4-3231543f6d87" />
+ </p>
+
+
+
