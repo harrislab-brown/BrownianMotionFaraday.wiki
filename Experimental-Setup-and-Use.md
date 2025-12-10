@@ -37,7 +37,7 @@
 
 6. Fill the bath with water to the brim (volume: 39 mL).  
    A spillover zone allows slight overfill.  
-   For 3D-printed white disks (`surfer_12mm.stl`), over-fill by 5–10 mL to avoid particles sticking.
+   For 3D-printed white disks (`surfer_12mm.stl`), under-fill by 5–10 mL. Under(over)-filling the container leads to an upward(downward) meniscus on the boundaries of the bath.
 
    <p align="center">
      <img src="https://github.com/user-attachments/assets/bfe7fded-1099-4727-9e3a-694dda5476aa" width="45%">
