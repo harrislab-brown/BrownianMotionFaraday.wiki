@@ -54,7 +54,7 @@
      <img src="https://github.com/user-attachments/assets/4d19fe56-9f07-4870-819c-3cca16e86a41" width="45%">
    </p>
 
-8. An example filming setup is shown below.
+8. An example filming setup is shown below (wires removed for clarity).
    <p align="center">
      <img src="https://github.com/user-attachments/assets/007fd752-7eb1-4eae-8bd4-3231543f6d87" width="45%">
    </p>
