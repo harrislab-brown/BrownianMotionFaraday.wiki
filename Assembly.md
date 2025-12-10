@@ -2,10 +2,10 @@
 
 1. The speaker bath is comprised of three parts:
    - Speaker  
-   - 3D-printed bath  
-   - 3D-printed conical insert  
+   - 3D-printed bath (`bath.stl`)  
+   - 3D-printed conical insert (`threaded_mount.stl`)   
 
-   In addition, a 3D-printed leveler and wrench are used to ensure that the bath is glued in as level and securely as possible.
+   In addition, a 3D-printed leveler (`mount_alignment_jig.stl`) and wrench (`mount_wrench.stl`) are used to ensure that the bath is glued in as level and securely as possible.
 
    <p align="center">
      <img src="https://github.com/user-attachments/assets/a655c2ad-1bf1-49ab-8957-fbc935740389" width="400">
