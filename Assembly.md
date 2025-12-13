@@ -19,7 +19,7 @@
    </p>
 
 3. Using a hot glue gun, apply a bead of glue to the conical portion of the insert.  
-   Place the conical insert into the cone of the speaker.  
+   Quickly the conical insert into the cone of the speaker before the glue cools.  
    Push down on the leveler to ensure the glue bonds the insert to the speaker.  
    The leveler should be flat. Hold for at least 30 seconds.
 
