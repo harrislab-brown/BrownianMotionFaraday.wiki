@@ -8,7 +8,7 @@
    In addition, a 3D-printed leveler (`mount_alignment_jig.stl`) and wrench (`mount_wrench.stl`) are used to ensure that the bath is glued in as level and securely as possible.
 
    <p align="center">
-     <img src="https://github.com/user-attachments/assets/a655c2ad-1bf1-49ab-8957-fbc935740389" width="400">
+     <img src="https://github.com/user-attachments/assets/1e3cfb35-8112-4fb2-b0c8-db4ebd557e40" width="45%">
    </p>
 
 2. Take the conical insert and screw it onto the leveler.
