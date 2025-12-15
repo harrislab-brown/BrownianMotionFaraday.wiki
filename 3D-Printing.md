@@ -30,4 +30,6 @@ Strength:
 | Surfer_12mm.stl | 1+ | White | Standard | No |
 | Surfer_10mm.stl | 1+ | White | Standard | No |
 | Surfer_8mm.stl | 1+ | White | Standard | No |
-| 40mm_square_bath.stl | *Optional* | Black | Strength | Yes |
+| 40mm_square_bath.stl | *Optional** | Black | Strength | Yes |
+
+*40mm square bath used for faraday wave visualization images only
